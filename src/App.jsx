@@ -106,13 +106,13 @@ function Hero() {
     Contact Me ↗
   </a>
 
-  <a
-    href="/resume.pdf"
-    download="Antony_Flora_Resume.pdf"
-    className="primary-btn"
-  >
-    ↓ Download Resume
-  </a>
+<a
+  href={`${import.meta.env.BASE_URL}resume.pdf`}
+  download="Antony_Flora_Resume.pdf"
+  className="primary-btn"
+>
+  ↓ Download Resume
+</a>
 </div>
 
 
